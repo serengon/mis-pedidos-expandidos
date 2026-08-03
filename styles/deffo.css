@@ -1,0 +1,33 @@
+.oe-store-deffo.oe-loaded .woocommerce-orders-table__cell-order-actions a {
+  display: none !important;
+}
+
+tr.oe-detail-row > td {
+  padding: 0 16px 18px !important;
+  background: #fafafa;
+}
+
+.oe-store-deffo .oe-panel {
+  margin-top: 0;
+  padding-top: 14px;
+}
+
+.oe-store-deffo .oe-content .woocommerce-order-details {
+  width: 100%;
+  margin: 0;
+}
+
+.oe-store-deffo .oe-content .woocommerce-order-details__title {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.oe-store-deffo .oe-content table.order_details {
+  width: 100%;
+  margin: 0;
+}
+
+.oe-store-deffo .oe-content table.order_details th,
+.oe-store-deffo .oe-content table.order_details td {
+  padding: 9px 10px;
+}

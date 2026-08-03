@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "Mis Pedidos Expandidos",
+  "version": "0.4.0",
+  "description": "Muestra el contenido de tus pedidos directamente en la cuenta de tiendas compatibles.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://compragamer.com/*"
+      ],
+      "css": [
+        "styles/common.css",
+        "styles/compragamer.css"
+      ],
+      "js": [
+        "src/order-viewer.js",
+        "src/stores/compragamer.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://fullh4rd.com.ar/*"
+      ],
+      "css": [
+        "styles/common.css",
+        "styles/fullh4rd.css"
+      ],
+      "js": [
+        "src/order-viewer.js",
+        "src/stores/fullh4rd.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.deffo.com.ar/*"
+      ],
+      "css": [
+        "styles/common.css",
+        "styles/deffo.css"
+      ],
+      "js": [
+        "src/order-viewer.js",
+        "src/stores/deffo.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

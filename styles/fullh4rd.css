@@ -1,0 +1,40 @@
+.oe-status {
+  --oe-border: #d7dce0;
+  --oe-background: #f7f8f9;
+  --oe-color: #434a50;
+  --oe-loading-border: #f0be66;
+  --oe-loading-background: #fff8e8;
+  --oe-loading-color: #765010;
+  --oe-spinner-track: #ddd4c2;
+  --oe-spinner-active: #d48a10;
+}
+
+.oe-store-fullh4rd.oe-loaded > .go-to-order {
+  display: none !important;
+}
+
+.oe-store-fullh4rd .oe-content > .cart.air {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.oe-store-fullh4rd .oe-content article.item {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 88px;
+  margin: 0 !important;
+  padding: 12px 0 !important;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.09);
+}
+
+.oe-store-fullh4rd .oe-content article.item:last-of-type {
+  border-bottom: 0;
+}
+
+.oe-store-fullh4rd .oe-content article.item .image img {
+  max-width: 78px;
+}
